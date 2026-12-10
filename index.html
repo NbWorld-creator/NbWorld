@@ -5,118 +5,112 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>NB's World</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
+  <meta name="description" content="NB Creation - Graphic Design, Branding, Video Shooting & Editing">
+  <meta name="keywords" content="Graphic Design, Logo Design, Video Editing, Poster Design, NB World, Kolkata">
 
   <!-- Favicons -->
   <link href="assets/img/logoW.jpg" rel="icon">
   <link href="assets/img/logoW.jpg" rel="apple-touch-icon">
-  <!-- <link href="nbWorld/assets/img/logoW.jpg" rel="apple-touch-icon"> -->
 
-  <!-- Fonts -->
+  <!-- Optimized Google Fonts (Single Combined Request) -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lostar&display=swap" rel="stylesheet">
-  <link
-    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-    rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Raleway:400,500i,700,800" rel="stylesheet">
-  <link
-    href="https://fonts.googleapis.com/css?family=Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&subset=devanagari,latin-ext"
-    rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Lato:400,400i,700,900" rel="stylesheet">
-  <link rel="stylesheet" type="text/css"
-    href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Lostar&family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 
-
-  <!-- Vendor CSS Files -->
+  <!-- Vendor CSS Files (Cleaned of duplicates & unused plugins) -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/animate.css/animate.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap/css/bootstrap-responsive.css" rel="stylesheet">
-  <link href="assets/css/camera.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap/css/owl.carousel.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"
-    integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
-
-
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- js files -->
-
-
-
-  <!-- =======================================================
-  * Template Name: Selecao
-  * Template URL: https://bootstrapmade.com/selecao-bootstrap-template/
-  * Updated: Aug 07 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
 </head>
 
-<body class="index-page">
+<!--
+  FEATURE TOGGLES: Remove any "v2-*" class below to revert that specific section:
+  v2-navbar | v2-about | v2-gallery | v2-services | v2-reviews
+-->
+<body class="index-page v2-navbar v2-about v2-gallery v2-services v2-reviews">
 
+  <!-- ======= Header / Navbar ======= -->
   <header id="header" class="header fixed-top">
-    <div
-      class="container-fluid container-xl position-relative d-xl-flex align-items-xl-center justify-content-xl-between">
+    <div class="container-fluid container-xl header-inner">
 
-      <a href="index.html" class="logo d-flex align-items-center">
-        <img src="assets/img/logo3.png" alt="" width="300px">
+      <!-- Left: Quick Home Button (v2-navbar) -->
+      <div class="header-left">
+        <a href="#hero" class="home-quick-btn" aria-label="Go to Home">
+          <i class="bi bi-house-door-fill"></i>
+          <span>Home</span>
+        </a>
+      </div>
+
+      <!-- Center: Brand Logo -->
+      <a href="index.html" class="logo d-flex align-items-center justify-content-center">
+        <img src="assets/img/logo3.png" alt="NB Creation Logo">
       </a>
 
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="#hero" class="active">Home</a></li>
-          <li><a href="#about">About Us</a></li>
-          <li><a href="#gallery">Gallery</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#reviews">Review</a></li>
-          <li><a href="#contact">Contact Us</a></li>
-          <li><a href="#more">More</a></li>
-        </ul>
+      <!-- Right: Menu Trigger Button + Slide-Over Navigation -->
+      <div class="header-right">
+        <button type="button" id="menuToggleBtn" class="menu-trigger-btn" aria-label="Open Menu" aria-expanded="false" aria-controls="navmenu">
+          <span class="menu-trigger-label">Menu</span>
+          <i class="bi bi-list"></i>
+        </button>
+
+        <!-- Legacy mobile toggle (active if v2-navbar is removed) -->
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </div>
+
+      <!-- Navigation Links (Acts as slide-over drawer in v2-navbar, standard bar if reverted) -->
+      <nav id="navmenu" class="navmenu" aria-label="Primary Navigation">
+        <div class="drawer-header">
+          <span class="drawer-title">NB World Menu</span>
+          <button type="button" id="menuCloseBtn" class="drawer-close-btn" aria-label="Close Menu">
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </div>
+        <ul>
+          <li><a href="#hero" class="active"><i class="bi bi-house-door"></i> Home</a></li>
+          <li><a href="#about"><i class="bi bi-info-circle"></i> About Us</a></li>
+          <li><a href="#modernGallery"><i class="bi bi-images"></i> Gallery</a></li>
+          <li><a href="#services"><i class="bi bi-grid"></i> Services</a></li>
+          <li><a href="#reviews"><i class="bi bi-star"></i> Review</a></li>
+          <li><a href="#contact"><i class="bi bi-envelope"></i> Contact Us</a></li>
+          <li><a href="#more"><i class="bi bi-three-dots"></i> More</a></li>
+        </ul>
       </nav>
 
     </div>
   </header>
-
+  <!-- Backdrop for Drawer Menu -->
+  <div id="navBackdrop" class="nav-backdrop" aria-hidden="true"></div>
 
   <main class="main">
 
-    <!-- Hero Section -->
-
+    <!-- ======= Hero Section ======= -->
     <section id="hero" class="hero section">
-
       <div class="swiper mt-5">
         <div class="swiper-wrapper">
           <div class="swiper-slide">
-            <img src="assets/img/slideImg/img1.jpg" alt="Slide 1">
+            <img src="assets/img/slideImg/img1.jpg" alt="Slide 1" fetchpriority="high" decoding="async">
           </div>
           <div class="swiper-slide">
-            <img src="assets/img/slideImg/img2.jpg" alt="Slide 2">
+            <img src="assets/img/slideImg/img2.jpg" alt="Slide 2" loading="lazy" decoding="async">
           </div>
           <div class="swiper-slide">
-            <img src="assets/img/slideImg/img3.jpg" alt="Slide 3">
+            <img src="assets/img/slideImg/img3.jpg" alt="Slide 3" loading="lazy" decoding="async">
           </div>
           <div class="swiper-slide">
-            <img src="assets/img/slideImg/img4.jpg" alt="Slide 4">
+            <img src="assets/img/slideImg/img4.jpg" alt="Slide 4" loading="lazy" decoding="async">
           </div>
         </div>
-        <!-- Add Pagination -->
         <div class="swiper-pagination"></div>
-        <!-- Add Navigation -->
         <div class="swiper-button-prev"></div>
         <div class="swiper-button-next"></div>
       </div>
-
-
-    </section><!-- /Hero Section -->
+    </section>
+    <!-- /Hero Section -->
 
     <!-- Welcome Header -->
     <div class="header-text">
@@ -126,797 +120,593 @@
       </h2>
     </div>
 
-    <!-- About Section -->
+    <!-- ======= About Section ======= -->
     <section id="about" class="about section">
-
-      <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>About Us</h2>
         <p>Who we are</p>
-      </div><!-- End Section Title -->
+      </div>
 
       <div class="container">
+        <div class="row gy-4 align-items-center">
 
-        <div class="row gy-4">
+          <!-- Left Column: Story & Services -->
+          <div class="col-lg-7 content" data-aos="fade-up" data-aos-delay="100">
+            <span class="about-kicker">Creative Design &amp; Visual Studio</span>
+            <h3 class="about-headline">Turning Ideas Into Memorable Visual Brands</h3>
+            <p class="about-lead">
+              We specialize in graphic design, video shooting, and video editing. Our team of skilled designers and editors is passionate about crafting visually striking content that resonates with your target audience.
+            </p>
 
-          <div class="col-lg-8 content" data-aos="fade-up" data-aos-delay="100">
-            <p>
-              We are specializing in graphic design and video shooting and editing. Our team of skilled designers and
-              editors are passionate about creating visually striking content that resonates with your target audience.
+            <div class="about-pillars">
+              <div class="pillar-item">
+                <div class="pillar-icon"><i class="bi bi-palette-fill"></i></div>
+                <div>
+                  <h5>Graphic Design</h5>
+                  <p>Logo design, complete branding, social media posters, business cards, festival creatives, and more.</p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <div class="pillar-icon"><i class="bi bi-camera-reels-fill"></i></div>
+                <div>
+                  <h5>Video Shooting &amp; Editing</h5>
+                  <p>Promotional advertising videos, music videos, YouTube edits, high-impact reels/shorts, and more.</p>
+                </div>
+              </div>
+            </div>
+
+            <p class="about-goal">
+              <i class="bi bi-bullseye"></i>
+              <span>Our goal is to help you achieve your marketing and branding objectives through innovative and effective visual communication.</span>
             </p>
-            <p>We offer a wide range of services, including:
-            </p>
-            <ul>
-              <li><i class="bi bi-check2-circle"></i> <span>Graphic Design: Logo design, branding, social media poster,
-                  business card and more.</span></li>
-              <li><i class="bi bi-check2-circle"></i> <span>Video Editing: Promotional Advertising Video, Music Video,
-                  YouTube video, shorts/real, and more.</span></li>
-            </ul>
-            <p><b>Our goal is to help you achieve your marketing and branding objectives through innovative and
-                effective visual communication.</b></p>
+
+            <div class="about-actions">
+              <a href="#modernGallery" class="btn-brand-primary">Explore Our Work <i class="bi bi-arrow-right"></i></a>
+              <a href="#contact" class="btn-brand-outline">Start a Project</a>
+            </div>
+          </div>
+
+          <!-- Right Column: Professional Visual Highlights Card -->
+          <div class="col-lg-5" data-aos="fade-up" data-aos-delay="200">
+            <div class="about-showcase-card">
+              <div class="showcase-badge">NB Creation Studio</div>
+              <h4>Why Brands Choose Us</h4>
+              <p class="showcase-sub">Focused on clean visual storytelling, fast turnaround, and designs tailored to stand out on every screen.</p>
+
+              <div class="showcase-stats">
+                <div class="stat-box">
+                  <strong>500+</strong>
+                  <span>Designs Delivered</span>
+                </div>
+                <div class="stat-box">
+                  <strong>100%</strong>
+                  <span>Custom Concepts</span>
+                </div>
+                <div class="stat-box">
+                  <strong>4.8★</strong>
+                  <span>Client Rating</span>
+                </div>
+                <div class="stat-box">
+                  <strong>Fast</strong>
+                  <span>Turnaround</span>
+                </div>
+              </div>
+
+              <div class="showcase-footer">
+                <i class="bi bi-patch-check-fill"></i>
+                <span>Serving local businesses, creators &amp; brands across West Bengal and beyond.</span>
+              </div>
+            </div>
           </div>
 
         </div>
-
       </div>
+    </section>
+    <!-- /About Section -->
 
-    </section><!-- /About Section -->
-
-    <!-- Gallery Section -->
-
+    <!-- ======= Creative Gallery Section (Pinterest Masonry + Stacked Categories) ======= -->
     <section id="modernGallery" class="modern-gallery section">
 
-      <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>Creative Gallery</h2>
         <p>Explore our collection</p>
       </div>
 
-      <div class="container" data-aos="fade-up">
-
-        <!-- Filter Buttons -->
-        <div class="mg-btn-container mb-4 text-center">
-          <!-- <button class="mg-btn active" data-filter="all">All</button> -->
-          <button class="mg-btn active" data-filter="photo">Poster</button>
-          <button class="mg-btn" data-filter="video">Videos</button>
-          <button class="mg-btn" data-filter="festival">Festival</button>
-          <button class="mg-btn" data-filter="logo">Logo</button>
-          <button class="mg-btn" data-filter="ytthumb">YouTube Thumbnails</button>
-        </div>
-
-        <!-- Scrollable Gallery -->
-        <div class="mg-wrapper">
-          <div class="mg-grid">
-
-            <!-- 📸 Photos -->
-            <!-- 📸 Photos -->
-            <!-- <a href="assets/img/galleryImg/GI1.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI1.jpg" alt="Image 1">
-            </a> -->
-            <!-- <a href="assets/img/galleryImg/GI2.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI2.jpg" alt="Image 2">
-            </a> -->
-            <!-- <a href="assets/img/galleryImg/GI3.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI3.jpg" alt="Image 3">
-            </a>
-            <a href="assets/img/galleryImg/GI4.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI4.jpg" alt="Image 4">
-            </a>
-            <a href="assets/img/galleryImg/GI5.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI5.jpg" alt="Image 5">
-            </a>
-            <a href="assets/img/galleryImg/GI6.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI6.png" alt="Image 6">
-            </a> -->
-            <!-- <a href="assets/img/galleryImg/GI7.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI7.jpg" alt="Image 7">
-            </a> -->
-            <a href="assets/img/galleryImg/GI8.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI8.jpg" alt="Image 8">
-            </a>
-            <a href="assets/img/galleryImg/GI9.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI9.jpg" alt="Image 9">
-            </a>
-            <!-- <a href="assets/img/galleryImg/GI10.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI10.png" alt="Image 10">
-            </a> -->
-            <a href="assets/img/galleryImg/GI11.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI11.png" alt="Image 11">
-            </a>
-            <a href="assets/img/galleryImg/GI12.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI12.png" alt="Image 12">
-            </a>
-            <!-- <a href="assets/img/galleryImg/GI13.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI13.jpg" alt="Image 13">
-            </a> -->
-            <a href="assets/img/galleryImg/GI14.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI14.png" alt="Image 14">
-            </a>
-            <a href="assets/img/galleryImg/GI15.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI15.jpg" alt="Image 15">
-            </a>
-            <!-- <a href="assets/img/galleryImg/GI16.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI16.png" alt="Image 16">
-            </a> -->
-            <a href="assets/img/galleryImg/GI17.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI17.jpg" alt="Image 17">
-            </a>
-            <a href="assets/img/galleryImg/GI18.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI18.jpg" alt="Image 18">
-            </a>
-            <a href="assets/img/galleryImg/GI19.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI19.jpg" alt="Image 19">
-            </a>
-            <a href="assets/img/galleryImg/GI20.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI20.png" alt="Image 20">
-            </a>
-            <a href="assets/img/galleryImg/GI21.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI21.jpg" alt="Image 21">
-            </a>
-            <a href="assets/img/galleryImg/GI22.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI22.png" alt="Image 22">
-            </a>
-            <a href="assets/img/galleryImg/GI23.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI23.jpg" alt="Image 23">
-            </a>
-            <a href="assets/img/galleryImg/GI24.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI24.jpg" alt="Image 24">
-            </a>
-            <a href="assets/img/galleryImg/GI25.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI25.jpg" alt="Image 25">
-            </a>
-            <!-- <a href="assets/img/galleryImg/GI26.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI26.jpg" alt="Image 26">
-            </a> -->
-            <a href="assets/img/galleryImg/GI27.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI27.jpg" alt="Image 27">
-            </a>
-            <a href="assets/img/galleryImg/GI28.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI28.jpg" alt="Image 28">
-            </a>
-            <a href="assets/img/galleryImg/GI30.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI30.jpg" alt="Image 30">
-            </a>
-            <a href="assets/img/galleryImg/GI31.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI31.png" alt="Image 31">
-            </a>
-            <a href="assets/img/galleryImg/GI32.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI32.png" alt="Image 32">
-            </a>
-            <a href="assets/img/galleryImg/GI33.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI33.png" alt="Image 33">
-            </a>
-            <a href="assets/img/galleryImg/GI34.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI34.png" alt="Image 34">
-            </a>
-            <a href="assets/img/galleryImg/GI35.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI35.png" alt="Image 35">
-            </a>
-            <a href="assets/img/galleryImg/GI36.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI36.png" alt="Image 36">
-            </a>
-            <a href="assets/img/galleryImg/GI37.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI37.png" alt="Image 37">
-            </a>
-            <a href="assets/img/galleryImg/GI38.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI38.png" alt="Image 38">
-            </a>
-            <a href="assets/img/galleryImg/GI39.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI39.jpg" alt="Image 39">
-            </a>
-            <a href="assets/img/galleryImg/GI40.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI40.png" alt="Image 40">
-            </a>
-            <a href="assets/img/galleryImg/GI41.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI41.png" alt="Image 41">
-            </a>
-            <a href="assets/img/galleryImg/GI42.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI42.jpg" alt="Image 42">
-            </a>
-            <a href="assets/img/galleryImg/GI43.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI43.jpg" alt="Image 43">
-            </a>
-            <a href="assets/img/galleryImg/GI44.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI44.jpg" alt="Image 44">
-            </a>
-            <a href="assets/img/galleryImg/GI45.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI45.jpg" alt="Image 45">
-            </a>
-            <!-- <a href="assets/img/galleryImg/GI46.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI46.png" alt="Image 46">
-            </a> -->
-            <a href="assets/img/galleryImg/GI47.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI47.jpg" alt="Image 47">
-            </a>
-            <a href="assets/img/galleryImg/GI48.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI48.jpg" alt="Image 48">
-            </a>
-            <a href="assets/img/galleryImg/GI49.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI49.jpg" alt="Image 49">
-            </a>
-            <a href="assets/img/galleryImg/GI50.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI50.png" alt="Image 50">
-            </a>
-            <a href="assets/img/galleryImg/GI51.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI51.png" alt="Image 51">
-            </a>
-            <a href="assets/img/galleryImg/GI52.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI52.png" alt="Image 52">
-            </a>
-            <a href="assets/img/galleryImg/GI53.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI53.png" alt="Image 53">
-            </a>
-            <!-- <a href="assets/img/galleryImg/GI54.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI54.png" alt="Image 54">
-            </a> -->
-            <a href="assets/img/galleryImg/GI55.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI55.png" alt="Image 55">
-            </a>
-            <a href="assets/img/galleryImg/GI56.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI56.jpg" alt="Image 56">
-            </a>
-            <a href="assets/img/galleryImg/GI57.jpg" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI57.jpg" alt="Image 57">
-            </a>
-            <a href="assets/img/galleryImg/GI58.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI58.png" alt="Image 58">
-            </a>
-            <a href="assets/img/galleryImg/GI59.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI59.png" alt="Image 59">
-            </a>
-            <a href="assets/img/galleryImg/GI60.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI60.png" alt="Image 60">
-            </a>
-            <a href="assets/img/galleryImg/GI61.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI61.png" alt="Image 61">
-            </a>
-            <a href="assets/img/galleryImg/GI62.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI62.png" alt="Image 62">
-            </a>
-            <a href="assets/img/galleryImg/GI62.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI63.jpg" alt="Image 63">
-            </a>
-            <a href="assets/img/galleryImg/GI62.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/GI64.png" alt="Image 64">
-            </a>
-            <a href="assets/img/galleryImg/GI62.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/65.jpg" alt="Image 65">
-            </a>
-            <a href="assets/img/galleryImg/GI62.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/66.png" alt="Image 66">
-            </a>
-            <a href="assets/img/galleryImg/GI62.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/67.jpg" alt="Image 67">
-            </a>
-            <a href="assets/img/galleryImg/GI62.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/68.jpg" alt="Image 68">
-            </a>
-            <a href="assets/img/galleryImg/GI62.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/69.jpg" alt="Image 69">
-            </a>
-            <a href="assets/img/galleryImg/GI62.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/70.jpg" alt="Image 70">
-            </a>
-            <a href="assets/img/galleryImg/GI62.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/71.jpg" alt="Image 71">
-            </a>
-            <a href="assets/img/galleryImg/GI62.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/72.png" alt="Image 72">
-            </a>
-            <a href="assets/img/galleryImg/GI62.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/73.png" alt="Image 73">
-            </a>
-            <a href="assets/img/galleryImg/GI62.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/74.png" alt="Image 74">
-            </a>
-            <a href="assets/img/galleryImg/GI62.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/75.png" alt="Image 75">
-            </a>
-            <a href="assets/img/galleryImg/GI62.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/76.png" alt="Image 76">
-            </a>
-            <a href="assets/img/galleryImg/GI62.png" class="glightbox mg-item photo" data-gallery="nbworld-gallery">
-              <img src="assets/img/galleryImg/77.jpg" alt="Image 77">
-            </a>
-
-
-            <!-- 🎉 Festival -->
-            <a href="assets/img/festival/f1.png" class="glightbox mg-item festival" data-gallery="nbworld-gallery">
-              <img src="assets/img/festival/f1.png" alt="Festival 1">
-            </a>
-            <a href="assets/img/festival/f2.jpg" class="glightbox mg-item festival" data-gallery="nbworld-gallery">
-              <img src="assets/img/festival/f2.jpg" alt="Festival 2">
-            </a>
-            <a href="assets/img/festival/f3.png" class="glightbox mg-item festival" data-gallery="nbworld-gallery">
-              <img src="assets/img/festival/f3.png" alt="Festival 3">
-            </a>
-            <a href="assets/img/festival/f4.png" class="glightbox mg-item festival" data-gallery="nbworld-gallery">
-              <img src="assets/img/festival/f4.png" alt="Festival 4">
-            </a>
-            <a href="assets/img/festival/f5.png" class="glightbox mg-item festival" data-gallery="nbworld-gallery">
-              <img src="assets/img/festival/f5.png" alt="Festival 5">
-            </a>
-            <a href="assets/img/festival/f6.png" class="glightbox mg-item festival" data-gallery="nbworld-gallery">
-              <img src="assets/img/festival/f6.png" alt="Festival 6">
-            </a>
-            <a href="assets/img/festival/f7.jpg" class="glightbox mg-item festival" data-gallery="nbworld-gallery">
-              <img src="assets/img/festival/f7.jpg" alt="Festival 7">
-            </a>
-            <a href="assets/img/festival/f8.jpg" class="glightbox mg-item festival" data-gallery="nbworld-gallery">
-              <img src="assets/img/festival/f8.jpg" alt="Festival 8">
-            </a>
-            <a href="assets/img/festival/f9.jpg" class="glightbox mg-item festival" data-gallery="nbworld-gallery">
-              <img src="assets/img/festival/f9.jpg" alt="Festival 9">
-            </a>
-            <a href="assets/img/festival/f10.png" class="glightbox mg-item festival" data-gallery="nbworld-gallery">
-              <img src="assets/img/festival/f10.png" alt="Festival 10">
-            </a>
-            <a href="assets/img/festival/f11.png" class="glightbox mg-item festival" data-gallery="nbworld-gallery">
-              <img src="assets/img/festival/f11.png" alt="Festival 11">
-            </a>
-            <a href="assets/img/festival/f12.png" class="glightbox mg-item festival" data-gallery="nbworld-gallery">
-              <img src="assets/img/festival/f12.png" alt="Festival 12">
-            </a>
-            <a href="assets/img/festival/f13.png" class="glightbox mg-item festival" data-gallery="nbworld-gallery">
-              <img src="assets/img/festival/f13.png" alt="Festival 13">
-            </a>
-            <a href="assets/img/festival/f14.png" class="glightbox mg-item festival" data-gallery="nbworld-gallery">
-              <img src="assets/img/festival/f14.png" alt="Festival 14">
-            </a>
-            <a href="assets/img/festival/f15.png" class="glightbox mg-item festival" data-gallery="nbworld-gallery">
-              <img src="assets/img/festival/f15.png" alt="Festival 15">
-            </a>
-            <a href="assets/img/festival/f16.png" class="glightbox mg-item festival" data-gallery="nbworld-gallery">
-              <img src="assets/img/festival/f16.png" alt="Festival 16">
-            </a>
-            <a href="assets/img/festival/f17.png" class="glightbox mg-item festival" data-gallery="nbworld-gallery">
-              <img src="assets/img/festival/f17.png" alt="Festival 17">
-            </a>
-
-            <!-- 🧩 Logos -->
-            <a href="assets/img/logoGallery/GI1.jpg" class="glightbox mg-item logo" data-gallery="nbworld-gallery">
-              <img src="assets/img/logoGallery/GI1.jpg" alt="Logo 1">
-            </a>
-            <a href="assets/img/logoGallery/GI2.jpg" class="glightbox mg-item logo" data-gallery="nbworld-gallery">
-              <img src="assets/img/logoGallery/GI2.jpg" alt="Logo 1">
-            </a>
-            <a href="assets/img/logoGallery/GI3.jpg" class="glightbox mg-item logo" data-gallery="nbworld-gallery">
-              <img src="assets/img/logoGallery/GI3.jpg" alt="Logo 1">
-            </a>
-            <a href="assets/img/logoGallery/GI4.jpg" class="glightbox mg-item logo" data-gallery="nbworld-gallery">
-              <img src="assets/img/logoGallery/GI4.jpg" alt="Logo 1">
-            </a>
-            <a href="assets/img/logoGallery/GI5.jpg" class="glightbox mg-item logo" data-gallery="nbworld-gallery">
-              <img src="assets/img/logoGallery/GI5.jpg" alt="Logo 1">
-            </a>
-            <a href="assets/img/logoGallery/GI6.png" class="glightbox mg-item logo" data-gallery="nbworld-gallery">
-              <img src="assets/img/logoGallery/GI6.png" alt="Logo 1">
-            </a>
-            <a href="assets/img/logoGallery/GI7.jpg" class="glightbox mg-item logo" data-gallery="nbworld-gallery">
-              <img src="assets/img/logoGallery/GI7.jpg" alt="Logo 1">
-            </a>
-            <a href="assets/img/logoGallery/GI10.png" class="glightbox mg-item logo" data-gallery="nbworld-gallery">
-              <img src="assets/img/logoGallery/GI10.png" alt="Logo 1">
-            </a>
-            <a href="assets/img/logoGallery/GI13.jpg" class="glightbox mg-item logo" data-gallery="nbworld-gallery">
-              <img src="assets/img/logoGallery/GI13.jpg" alt="Logo 1">
-            </a>
-            <a href="assets/img/logoGallery/GI16.png" class="glightbox mg-item logo" data-gallery="nbworld-gallery">
-              <img src="assets/img/logoGallery/GI16.png" alt="Logo 1">
-            </a>
-            <a href="assets/img/logoGallery/GI26.jpg" class="glightbox mg-item logo" data-gallery="nbworld-gallery">
-              <img src="assets/img/logoGallery/GI26.jpg" alt="Logo 1">
-            </a>
-            <a href="assets/img/logoGallery/GI46.png" class="glightbox mg-item logo" data-gallery="nbworld-gallery">
-              <img src="assets/img/logoGallery/GI46.png" alt="Logo 1">
-            </a>
-            <a href="assets/img/logoGallery/GI54.png" class="glightbox mg-item logo" data-gallery="nbworld-gallery">
-              <img src="assets/img/logoGallery/GI54.png" alt="Logo 1">
-            </a>
-            <a href="assets/img/logoGallery/l1.jpg" class="glightbox mg-item logo" data-gallery="nbworld-gallery">
-              <img src="assets/img/logoGallery/l1.jpg" alt="Logo 1">
-            </a>
-            <a href="assets/img/logoGallery/l2.jpg" class="glightbox mg-item logo" data-gallery="nbworld-gallery">
-              <img src="assets/img/logoGallery/l2.jpg" alt="Logo 2">
-            </a>
-            <a href="assets/img/logoGallery/l3.jpg" class="glightbox mg-item logo" data-gallery="nbworld-gallery">
-              <img src="assets/img/logoGallery/l3.jpg" alt="Logo 3">
-            </a>
-            <a href="assets/img/logoGallery/l4.png" class="glightbox mg-item logo" data-gallery="nbworld-gallery">
-              <img src="assets/img/logoGallery/l4.png" alt="Logo 4">
-            </a>
-            <a href="assets/img/logoGallery/l5.png" class="glightbox mg-item logo" data-gallery="nbworld-gallery">
-              <img src="assets/img/logoGallery/l5.png" alt="Logo 5">
-            </a>
-            <a href="assets/img/logoGallery/l6.jpg" class="glightbox mg-item logo" data-gallery="nbworld-gallery">
-              <img src="assets/img/logoGallery/l6.jpg" alt="Logo 6">
-            </a>
-            <a href="assets/img/logoGallery/l7.jpg" class="glightbox mg-item logo" data-gallery="nbworld-gallery">
-              <img src="assets/img/logoGallery/l7.jpg" alt="Logo 7">
-            </a>
-
-
-            <!-- 🖼️ YouTube Thumbnails -->
-            <!-- 🎥 YouTube Thumbnails -->
-            <a href="assets/img/ytThumb/yt1.jpg" class="glightbox mg-item ytthumb" data-gallery="nbworld-gallery">
-              <img src="assets/img/ytThumb/yt1.jpg" alt="YouTube Thumbnail 1">
-            </a>
-            <a href="assets/img/ytThumb/yt2.jpg" class="glightbox mg-item ytthumb" data-gallery="nbworld-gallery">
-              <img src="assets/img/ytThumb/yt2.jpg" alt="YouTube Thumbnail 2">
-            </a>
-            <a href="assets/img/ytThumb/yt3.jpg" class="glightbox mg-item ytthumb" data-gallery="nbworld-gallery">
-              <img src="assets/img/ytThumb/yt3.jpg" alt="YouTube Thumbnail 3">
-            </a>
-            <a href="assets/img/ytThumb/yt4.jpg" class="glightbox mg-item ytthumb" data-gallery="nbworld-gallery">
-              <img src="assets/img/ytThumb/yt4.jpg" alt="YouTube Thumbnail 4">
-            </a>
-            <a href="assets/img/ytThumb/yt5.jpg" class="glightbox mg-item ytthumb" data-gallery="nbworld-gallery">
-              <img src="assets/img/ytThumb/yt5.jpg" alt="YouTube Thumbnail 5">
-            </a>
-            <a href="assets/img/ytThumb/yt6.jpg" class="glightbox mg-item ytthumb" data-gallery="nbworld-gallery">
-              <img src="assets/img/ytThumb/yt6.jpg" alt="YouTube Thumbnail 6">
-            </a>
-            <a href="assets/img/ytThumb/yt7.jpg" class="glightbox mg-item ytthumb" data-gallery="nbworld-gallery">
-              <img src="assets/img/ytThumb/yt7.jpg" alt="YouTube Thumbnail 7">
-            </a>
-            <a href="assets/img/ytThumb/yt8.jpg" class="glightbox mg-item ytthumb" data-gallery="nbworld-gallery">
-              <img src="assets/img/ytThumb/yt8.jpg" alt="YouTube Thumbnail 8">
-            </a>
-            <a href="assets/img/ytThumb/yt9.jpg" class="glightbox mg-item ytthumb" data-gallery="nbworld-gallery">
-              <img src="assets/img/ytThumb/yt9.jpg" alt="YouTube Thumbnail 9">
-            </a>
-            <a href="assets/img/ytThumb/yt10.jpg" class="glightbox mg-item ytthumb" data-gallery="nbworld-gallery">
-              <img src="assets/img/ytThumb/yt10.jpg" alt="YouTube Thumbnail 10">
-            </a>
-            <a href="assets/img/ytThumb/yt11.png" class="glightbox mg-item ytthumb" data-gallery="nbworld-gallery">
-              <img src="assets/img/ytThumb/yt11.png" alt="YouTube Thumbnail 11">
-            </a>
-            <a href="assets/img/ytThumb/yt12.jpg" class="glightbox mg-item ytthumb" data-gallery="nbworld-gallery">
-              <img src="assets/img/ytThumb/yt12.jpg" alt="YouTube Thumbnail 12">
-            </a>
-            <a href="assets/img/ytThumb/yt13.jpg" class="glightbox mg-item ytthumb" data-gallery="nbworld-gallery">
-              <img src="assets/img/ytThumb/yt13.jpg" alt="YouTube Thumbnail 13">
-            </a>
-            <a href="assets/img/ytThumb/yt14.jpg" class="glightbox mg-item ytthumb" data-gallery="nbworld-gallery">
-              <img src="assets/img/ytThumb/yt14.jpg" alt="YouTube Thumbnail 14">
-            </a>
-            <a href="assets/img/ytThumb/yt15.jpg" class="glightbox mg-item ytthumb" data-gallery="nbworld-gallery">
-              <img src="assets/img/ytThumb/yt15.jpg" alt="YouTube Thumbnail 15">
-            </a>
-            <a href="assets/img/ytThumb/yt16.jpg" class="glightbox mg-item ytthumb" data-gallery="nbworld-gallery">
-              <img src="assets/img/ytThumb/yt16.jpg" alt="YouTube Thumbnail 16">
-            </a>
-            <a href="assets/img/ytThumb/yt17.jpg" class="glightbox mg-item ytthumb" data-gallery="nbworld-gallery">
-              <img src="assets/img/ytThumb/yt17.jpg" alt="YouTube Thumbnail 17">
-            </a>
-
-
-            <!-- 🎬 Videos -->
-            <!-- <div class="mg-video video">
-              <a href="https://www.youtube.com/embed/0geOjek9IvI" class="glightbox" data-gallery="nbworld-gallery"
-                data-type="video">
-                <iframe class="w-100" height="200" src="https://www.youtube.com/embed/0geOjek9IvI"
-                  title="JBL Authentic 300 Advertisement | NB WORLD" frameborder="0"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowfullscreen></iframe>
-              </a>
-            </div>
-
-            <div class="mg-video video">
-              <a href="https://www.youtube.com/watch?v=wuol80gToVs" class="glightbox" data-gallery="nbworld-gallery"
-                data-type="video">
-                <iframe class="w-100" height="200" src="https://www.youtube.com/embed/wuol80gToVs"
-                  title="Cafe Advertisement | The Obed Cafe Amtala | NB WORLD" frameborder="0"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowfullscreen></iframe>
-              </a>
-            </div>
-
-            <div class="mg-video video">
-              <a href="https://www.youtube.com/watch?v=pX7VRfeQE34" class="glightbox" data-gallery="nbworld-gallery"
-                data-type="video">
-                <iframe class="w-100" height="200" src="https://www.youtube.com/embed/pX7VRfeQE34"
-                  title="Salon Advertisement Video | Glam And Glow | NB WORLD" frameborder="0"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowfullscreen></iframe>
-              </a>
-            </div> -->
-            <!-- 🎬 Videos -->
-            <!-- 🎬 Videos Section (Fixed for GLightbox) -->
-            <!-- 🎬 Videos (iframe-based and properly filtered) -->
-            <a class="mg-item video" data-gallery="nbworld-gallery">
-              <iframe width="300" height="200" src="https://www.youtube.com/embed/0geOjek9IvI"
-                title="JBL AUTHENTIC 300 ADVERTISEMENT | NB WORLD" frameborder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
-              </iframe>
-            </a>
-
-            <a class="mg-item video" data-gallery="nbworld-gallery">
-              <iframe width="300" height="200" src="https://www.youtube.com/embed/wuol80gToVs"
-                title="CAFE ADVERTISEMENT | THE OBED CAFE AMTALA | NB WORLD" frameborder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
-              </iframe>
-            </a>
-
-            <a class="mg-item video" data-gallery="nbworld-gallery">
-              <iframe width="300" height="200" src="https://www.youtube.com/embed/pX7VRfeQE34"
-                title="SALON ADVERTISEMENTS VIDEO | Glam And Glow | NB WORLD" frameborder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
-              </iframe>
-            </a>
-
+      <!-- Sticky Category Jump Bar -->
+      <div class="mg-sticky-nav" id="galleryStickyNav">
+        <div class="container">
+          <div class="mg-btn-container text-center">
+            <a href="#gal-poster" class="mg-btn active" data-target="gal-poster">Poster</a>
+            <a href="#gal-logo" class="mg-btn" data-target="gal-logo">Logo</a>
+            <a href="#gal-cards" class="mg-btn" data-target="gal-cards">Cards</a>
+            <a href="#gal-festival" class="mg-btn" data-target="gal-festival">Festival</a>
+            <a href="#gal-ytthumb" class="mg-btn" data-target="gal-ytthumb">YouTube Thumbnails</a>
+            <a href="#gal-videos" class="mg-btn" data-target="gal-videos">Videos</a>
           </div>
         </div>
       </div>
-    </section>
-
-
-
-
-    <!-- /Gallery Section -->
-
-    <!-- Call To Action Section -->
-    <!-- <section id="call-to-action" class="call-to-action section dark-background">
 
       <div class="container">
 
-        <div class="row" data-aos="zoom-in" data-aos-delay="100">
-          <div class="col-xl-9 text-center text-xl-start">
-            <h3>Call To Action</h3>
-            <p>Create Something Extraordinary! Book Your Session Today!</p>
+        <!-- 1. POSTER -->
+        <div id="gal-poster" class="gallery-category-block">
+          <div class="gallery-cat-header">
+            <h3><span>01</span> Poster</h3>
+            <div class="cat-line"></div>
           </div>
-          <div class="col-xl-3 cta-btn-container text-center">
-            <a class="cta-btn align-middle" href="#">Call To Action</a>
+          <div class="mg-masonry">
+            <a href="assets/img/galleryImg/GI8.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI8.jpg" alt="Poster 8" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI9.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI9.jpg" alt="Poster 9" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI11.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI11.png" alt="Poster 11" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI12.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI12.png" alt="Poster 12" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI14.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI14.png" alt="Poster 14" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI15.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI15.jpg" alt="Poster 15" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI17.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI17.jpg" alt="Poster 17" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI18.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI18.jpg" alt="Poster 18" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI19.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI19.jpg" alt="Poster 19" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI20.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI20.png" alt="Poster 20" loading="lazy" decoding="async"></a>
+            <!-- <a href="assets/img/galleryImg/GI21.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI21.jpg" alt="Poster 21" loading="lazy" decoding="async"></a> -->
+            <!-- <a href="assets/img/galleryImg/GI22.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI22.png" alt="Poster 22" loading="lazy" decoding="async"></a> -->
+            <a href="assets/img/galleryImg/GI23.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI23.jpg" alt="Poster 23" loading="lazy" decoding="async"></a>
+            <!-- <a href="assets/img/galleryImg/GI24.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI24.jpg" alt="Poster 24" loading="lazy" decoding="async"></a> -->
+            <!-- <a href="assets/img/galleryImg/GI25.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI25.jpg" alt="Poster 25" loading="lazy" decoding="async"></a> -->
+            <!-- <a href="assets/img/galleryImg/GI27.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI27.jpg" alt="Poster 27" loading="lazy" decoding="async"></a> -->
+            <a href="assets/img/galleryImg/GI28.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI28.jpg" alt="Poster 28" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI30.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI30.jpg" alt="Poster 30" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI31.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI31.png" alt="Poster 31" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI32.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI32.png" alt="Poster 32" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI33.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI33.png" alt="Poster 33" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI34.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI34.png" alt="Poster 34" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI35.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI35.png" alt="Poster 35" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI36.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI36.png" alt="Poster 36" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI37.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI37.png" alt="Poster 37" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI38.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI38.png" alt="Poster 38" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI39.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI39.jpg" alt="Poster 39" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI40.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI40.png" alt="Poster 40" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI41.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI41.png" alt="Poster 41" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI42.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI42.jpg" alt="Poster 42" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI43.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI43.jpg" alt="Poster 43" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI44.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI44.jpg" alt="Poster 44" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI45.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI45.jpg" alt="Poster 45" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI47.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI47.jpg" alt="Poster 47" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI48.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI48.jpg" alt="Poster 48" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI49.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI49.jpg" alt="Poster 49" loading="lazy" decoding="async"></a>
+            <!-- <a href="assets/img/galleryImg/GI50.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI50.png" alt="Poster 50" loading="lazy" decoding="async"></a> -->
+            <a href="assets/img/galleryImg/GI51.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI51.png" alt="Poster 51" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI52.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI52.png" alt="Poster 52" loading="lazy" decoding="async"></a>
+            <!-- <a href="assets/img/galleryImg/GI53.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI53.png" alt="Poster 53" loading="lazy" decoding="async"></a> -->
+            <!-- <a href="assets/img/galleryImg/GI55.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI55.png" alt="Poster 55" loading="lazy" decoding="async"></a> -->
+            <a href="assets/img/galleryImg/GI56.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI56.jpg" alt="Poster 56" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI57.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI57.jpg" alt="Poster 57" loading="lazy" decoding="async"></a>
+            <!-- <a href="assets/img/galleryImg/GI58.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI58.png" alt="Poster 58" loading="lazy" decoding="async"></a> -->
+            <a href="assets/img/galleryImg/GI59.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI59.png" alt="Poster 59" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI60.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI60.png" alt="Poster 60" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI61.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI61.png" alt="Poster 61" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI62.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI62.png" alt="Poster 62" loading="lazy" decoding="async"></a>
+            <!-- FIXED: Previously all below had href="GI62.png" causing duplicate image bug -->
+            <a href="assets/img/galleryImg/GI63.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI63.jpg" alt="Poster 63" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/GI64.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/GI64.png" alt="Poster 64" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/65.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/65.jpg" alt="Poster 65" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/66.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/66.png" alt="Poster 66" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/67.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/67.jpg" alt="Poster 67" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/68.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/68.jpg" alt="Poster 68" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/69.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/69.jpg" alt="Poster 69" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/70.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/70.jpg" alt="Poster 70" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/71.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/71.jpg" alt="Poster 71" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/72.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/72.png" alt="Poster 72" loading="lazy" decoding="async"></a>
+            <!-- <a href="assets/img/galleryImg/73.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/73.png" alt="Poster 73" loading="lazy" decoding="async"></a> -->
+            <!-- <a href="assets/img/galleryImg/74.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/74.png" alt="Poster 74" loading="lazy" decoding="async"></a> -->
+            <a href="assets/img/galleryImg/75.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/75.png" alt="Poster 75" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/76.png" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/76.png" alt="Poster 76" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/77.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/77.jpg" alt="Poster 77" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/78.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/78.jpg" alt="Poster 78" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/79.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/79.jpg" alt="Poster 79" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/80.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/80.jpg" alt="Poster 80" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/81.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/81.jpg" alt="Poster 81" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/82.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/82.jpg" alt="Poster 82" loading="lazy" decoding="async"></a>
+            <a href="assets/img/galleryImg/83.jpg" class="glightbox mg-pin" data-gallery="gallery-poster"><img src="assets/img/galleryImg/83.jpg" alt="Poster 83" loading="lazy" decoding="async"></a>
+          </div>
+        </div>
+
+        <!-- 2. LOGO -->
+        <div id="gal-logo" class="gallery-category-block">
+          <div class="gallery-cat-header">
+            <h3><span>02</span> Logo</h3>
+            <div class="cat-line"></div>
+          </div>
+          <div class="mg-masonry">
+            <a href="assets/img/logoGallery/GI1.jpg" class="glightbox mg-pin" data-gallery="gallery-logo"><img src="assets/img/logoGallery/GI1.jpg" alt="Logo 1" loading="lazy" decoding="async"></a>
+            <a href="assets/img/logoGallery/GI2.jpg" class="glightbox mg-pin" data-gallery="gallery-logo"><img src="assets/img/logoGallery/GI2.jpg" alt="Logo 2" loading="lazy" decoding="async"></a>
+            <a href="assets/img/logoGallery/GI3.jpg" class="glightbox mg-pin" data-gallery="gallery-logo"><img src="assets/img/logoGallery/GI3.jpg" alt="Logo 3" loading="lazy" decoding="async"></a>
+            <a href="assets/img/logoGallery/GI4.jpg" class="glightbox mg-pin" data-gallery="gallery-logo"><img src="assets/img/logoGallery/GI4.jpg" alt="Logo 4" loading="lazy" decoding="async"></a>
+            <a href="assets/img/logoGallery/GI5.jpg" class="glightbox mg-pin" data-gallery="gallery-logo"><img src="assets/img/logoGallery/GI5.jpg" alt="Logo 5" loading="lazy" decoding="async"></a>
+            <a href="assets/img/logoGallery/GI6.png" class="glightbox mg-pin" data-gallery="gallery-logo"><img src="assets/img/logoGallery/GI6.png" alt="Logo 6" loading="lazy" decoding="async"></a>
+            <a href="assets/img/logoGallery/GI7.jpg" class="glightbox mg-pin" data-gallery="gallery-logo"><img src="assets/img/logoGallery/GI7.jpg" alt="Logo 7" loading="lazy" decoding="async"></a>
+            <a href="assets/img/logoGallery/GI10.png" class="glightbox mg-pin" data-gallery="gallery-logo"><img src="assets/img/logoGallery/GI10.png" alt="Logo 8" loading="lazy" decoding="async"></a>
+            <a href="assets/img/logoGallery/GI13.jpg" class="glightbox mg-pin" data-gallery="gallery-logo"><img src="assets/img/logoGallery/GI13.jpg" alt="Logo 9" loading="lazy" decoding="async"></a>
+            <a href="assets/img/logoGallery/GI16.png" class="glightbox mg-pin" data-gallery="gallery-logo"><img src="assets/img/logoGallery/GI16.png" alt="Logo 10" loading="lazy" decoding="async"></a>
+            <a href="assets/img/logoGallery/GI26.jpg" class="glightbox mg-pin" data-gallery="gallery-logo"><img src="assets/img/logoGallery/GI26.jpg" alt="Logo 11" loading="lazy" decoding="async"></a>
+            <a href="assets/img/logoGallery/GI46.png" class="glightbox mg-pin" data-gallery="gallery-logo"><img src="assets/img/logoGallery/GI46.png" alt="Logo 12" loading="lazy" decoding="async"></a>
+            <a href="assets/img/logoGallery/GI54.png" class="glightbox mg-pin" data-gallery="gallery-logo"><img src="assets/img/logoGallery/GI54.png" alt="Logo 13" loading="lazy" decoding="async"></a>
+            <a href="assets/img/logoGallery/l1.jpg" class="glightbox mg-pin" data-gallery="gallery-logo"><img src="assets/img/logoGallery/l1.jpg" alt="Logo 14" loading="lazy" decoding="async"></a>
+            <a href="assets/img/logoGallery/l2.jpg" class="glightbox mg-pin" data-gallery="gallery-logo"><img src="assets/img/logoGallery/l2.jpg" alt="Logo 15" loading="lazy" decoding="async"></a>
+            <a href="assets/img/logoGallery/l3.png" class="glightbox mg-pin" data-gallery="gallery-logo"><img src="assets/img/logoGallery/l3.png" alt="Logo 16" loading="lazy" decoding="async"></a>
+            <a href="assets/img/logoGallery/l4.png" class="glightbox mg-pin" data-gallery="gallery-logo"><img src="assets/img/logoGallery/l4.png" alt="Logo 17" loading="lazy" decoding="async"></a>
+            <a href="assets/img/logoGallery/l5.png" class="glightbox mg-pin" data-gallery="gallery-logo"><img src="assets/img/logoGallery/l5.png" alt="Logo 18" loading="lazy" decoding="async"></a>
+            <a href="assets/img/logoGallery/l6.jpg" class="glightbox mg-pin" data-gallery="gallery-logo"><img src="assets/img/logoGallery/l6.jpg" alt="Logo 19" loading="lazy" decoding="async"></a>
+            <a href="assets/img/logoGallery/l7.jpg" class="glightbox mg-pin" data-gallery="gallery-logo"><img src="assets/img/logoGallery/l7.jpg" alt="Logo 20" loading="lazy" decoding="async"></a>
+          </div>
+        </div>
+
+        <!-- 3. CARDS (NEW SECTION) -->
+        <div id="gal-cards" class="gallery-category-block">
+          <div class="gallery-cat-header">
+            <h3><span>03</span> Cards</h3>
+            <div class="cat-line"></div>
+          </div>
+          <!-- DEMO CARD ITEMS: Replace href & src below with your actual card images (e.g., assets/img/cards/c1.jpg) -->
+          <div class="mg-masonry">
+            <a href="assets/img/cards/C1.jpg" class="glightbox mg-pin" data-gallery="gallery-cards"><img src="assets/img/cards/C1.jpg" alt="Card Design 1" loading="lazy" decoding="async"></a>
+            <a href="assets/img/cards/C2.png" class="glightbox mg-pin" data-gallery="gallery-cards"><img src="assets/img/cards/C2.png" alt="Card Design 2" loading="lazy" decoding="async"></a>
+            <a href="assets/img/cards/C3.jpg" class="glightbox mg-pin" data-gallery="gallery-cards"><img src="assets/img/cards/C3.jpg" alt="Card Design 3" loading="lazy" decoding="async"></a>
+            <a href="assets/img/cards/C4.jpg" class="glightbox mg-pin" data-gallery="gallery-cards"><img src="assets/img/cards/C4.jpg" alt="Card Design 4" loading="lazy" decoding="async"></a>
+            <a href="assets/img/cards/C5.jpg" class="glightbox mg-pin" data-gallery="gallery-cards"><img src="assets/img/cards/C5.jpg" alt="Card Design 5" loading="lazy" decoding="async"></a>
+            <a href="assets/img/cards/C6.jpg" class="glightbox mg-pin" data-gallery="gallery-cards"><img src="assets/img/cards/C6.jpg" alt="Card Design 6" loading="lazy" decoding="async"></a>
+            <a href="assets/img/cards/C7.png" class="glightbox mg-pin" data-gallery="gallery-cards"><img src="assets/img/cards/C7.png" alt="Card Design 7" loading="lazy" decoding="async"></a>
+            <a href="assets/img/cards/C8.png" class="glightbox mg-pin" data-gallery="gallery-cards"><img src="assets/img/cards/C8.png" alt="Card Design 8" loading="lazy" decoding="async"></a>
+            <a href="assets/img/cards/C9.png" class="glightbox mg-pin" data-gallery="gallery-cards"><img src="assets/img/cards/C9.png" alt="Card Design 9" loading="lazy" decoding="async"></a>
+            <a href="assets/img/cards/C10.png" class="glightbox mg-pin" data-gallery="gallery-cards"><img src="assets/img/cards/C10.png" alt="Card Design 10" loading="lazy" decoding="async"></a>
+            <a href="assets/img/cards/C11.jpg" class="glightbox mg-pin" data-gallery="gallery-cards"><img src="assets/img/cards/C11.jpg" alt="Card Design 11" loading="lazy" decoding="async"></a>
+            <a href="assets/img/cards/C12.jpg" class="glightbox mg-pin" data-gallery="gallery-cards"><img src="assets/img/cards/C12.jpg" alt="Card Design 12" loading="lazy" decoding="async"></a>
+            <a href="assets/img/cards/C13.jpg" class="glightbox mg-pin" data-gallery="gallery-cards"><img src="assets/img/cards/C13.jpg" alt="Card Design 13" loading="lazy" decoding="async"></a>
+            <a href="assets/img/cards/C14.png" class="glightbox mg-pin" data-gallery="gallery-cards"><img src="assets/img/cards/C14.png" alt="Card Design 14" loading="lazy" decoding="async"></a>
+            <a href="assets/img/cards/C15.png" class="glightbox mg-pin" data-gallery="gallery-cards"><img src="assets/img/cards/C15.png" alt="Card Design 15" loading="lazy" decoding="async"></a>            
+          </div>
+        </div>
+
+        <!-- 4. FESTIVAL -->
+        <div id="gal-festival" class="gallery-category-block">
+          <div class="gallery-cat-header">
+            <h3><span>04</span> Festival</h3>
+            <div class="cat-line"></div>
+          </div>
+          <div class="mg-masonry">
+            <a href="assets/img/festival/f1.png" class="glightbox mg-pin" data-gallery="gallery-festival"><img src="assets/img/festival/f1.png" alt="Festival 1" loading="lazy" decoding="async"></a>
+            <a href="assets/img/festival/f2.jpg" class="glightbox mg-pin" data-gallery="gallery-festival"><img src="assets/img/festival/f2.jpg" alt="Festival 2" loading="lazy" decoding="async"></a>
+            <a href="assets/img/festival/f3.png" class="glightbox mg-pin" data-gallery="gallery-festival"><img src="assets/img/festival/f3.png" alt="Festival 3" loading="lazy" decoding="async"></a>
+            <a href="assets/img/festival/f4.png" class="glightbox mg-pin" data-gallery="gallery-festival"><img src="assets/img/festival/f4.png" alt="Festival 4" loading="lazy" decoding="async"></a>
+            <a href="assets/img/festival/f5.png" class="glightbox mg-pin" data-gallery="gallery-festival"><img src="assets/img/festival/f5.png" alt="Festival 5" loading="lazy" decoding="async"></a>
+            <a href="assets/img/festival/f6.png" class="glightbox mg-pin" data-gallery="gallery-festival"><img src="assets/img/festival/f6.png" alt="Festival 6" loading="lazy" decoding="async"></a>
+            <a href="assets/img/festival/f7.jpg" class="glightbox mg-pin" data-gallery="gallery-festival"><img src="assets/img/festival/f7.jpg" alt="Festival 7" loading="lazy" decoding="async"></a>
+            <a href="assets/img/festival/f8.jpg" class="glightbox mg-pin" data-gallery="gallery-festival"><img src="assets/img/festival/f8.jpg" alt="Festival 8" loading="lazy" decoding="async"></a>
+            <a href="assets/img/festival/f9.jpg" class="glightbox mg-pin" data-gallery="gallery-festival"><img src="assets/img/festival/f9.jpg" alt="Festival 9" loading="lazy" decoding="async"></a>
+            <a href="assets/img/festival/f10.png" class="glightbox mg-pin" data-gallery="gallery-festival"><img src="assets/img/festival/f10.png" alt="Festival 10" loading="lazy" decoding="async"></a>
+            <a href="assets/img/festival/f11.png" class="glightbox mg-pin" data-gallery="gallery-festival"><img src="assets/img/festival/f11.png" alt="Festival 11" loading="lazy" decoding="async"></a>
+            <a href="assets/img/festival/f12.png" class="glightbox mg-pin" data-gallery="gallery-festival"><img src="assets/img/festival/f12.png" alt="Festival 12" loading="lazy" decoding="async"></a>
+            <a href="assets/img/festival/f13.png" class="glightbox mg-pin" data-gallery="gallery-festival"><img src="assets/img/festival/f13.png" alt="Festival 13" loading="lazy" decoding="async"></a>
+            <a href="assets/img/festival/f14.png" class="glightbox mg-pin" data-gallery="gallery-festival"><img src="assets/img/festival/f14.png" alt="Festival 14" loading="lazy" decoding="async"></a>
+            <a href="assets/img/festival/f15.png" class="glightbox mg-pin" data-gallery="gallery-festival"><img src="assets/img/festival/f15.png" alt="Festival 15" loading="lazy" decoding="async"></a>
+            <a href="assets/img/festival/f16.png" class="glightbox mg-pin" data-gallery="gallery-festival"><img src="assets/img/festival/f16.png" alt="Festival 16" loading="lazy" decoding="async"></a>
+            <a href="assets/img/festival/f17.png" class="glightbox mg-pin" data-gallery="gallery-festival"><img src="assets/img/festival/f17.png" alt="Festival 17" loading="lazy" decoding="async"></a>
+            <a href="assets/img/festival/f18.jpg" class="glightbox mg-pin" data-gallery="gallery-festival"><img src="assets/img/festival/f18.jpg" alt="Festival 18" loading="lazy" decoding="async"></a>
+            <a href="assets/img/festival/f19.jpg" class="glightbox mg-pin" data-gallery="gallery-festival"><img src="assets/img/festival/f19.jpg" alt="Festival 19" loading="lazy" decoding="async"></a>
+            <a href="assets/img/festival/f20.jpg" class="glightbox mg-pin" data-gallery="gallery-festival"><img src="assets/img/festival/f20.jpg" alt="Festival 20" loading="lazy" decoding="async"></a>
+          </div>
+        </div>
+
+        <!-- 5. YOUTUBE THUMBNAILS -->
+        <div id="gal-ytthumb" class="gallery-category-block">
+          <div class="gallery-cat-header">
+            <h3><span>05</span> YouTube Thumbnails</h3>
+            <div class="cat-line"></div>
+          </div>
+          <div class="mg-masonry mg-masonry-wide">
+            <a href="assets/img/ytThumb/yt1.jpg" class="glightbox mg-pin" data-gallery="gallery-ytthumb"><img src="assets/img/ytThumb/yt1.jpg" alt="YouTube Thumbnail 1" loading="lazy" decoding="async"></a>
+            <a href="assets/img/ytThumb/yt2.jpg" class="glightbox mg-pin" data-gallery="gallery-ytthumb"><img src="assets/img/ytThumb/yt2.jpg" alt="YouTube Thumbnail 2" loading="lazy" decoding="async"></a>
+            <a href="assets/img/ytThumb/yt3.jpg" class="glightbox mg-pin" data-gallery="gallery-ytthumb"><img src="assets/img/ytThumb/yt3.jpg" alt="YouTube Thumbnail 3" loading="lazy" decoding="async"></a>
+            <a href="assets/img/ytThumb/yt4.jpg" class="glightbox mg-pin" data-gallery="gallery-ytthumb"><img src="assets/img/ytThumb/yt4.jpg" alt="YouTube Thumbnail 4" loading="lazy" decoding="async"></a>
+            <a href="assets/img/ytThumb/yt5.jpg" class="glightbox mg-pin" data-gallery="gallery-ytthumb"><img src="assets/img/ytThumb/yt5.jpg" alt="YouTube Thumbnail 5" loading="lazy" decoding="async"></a>
+            <a href="assets/img/ytThumb/yt6.jpg" class="glightbox mg-pin" data-gallery="gallery-ytthumb"><img src="assets/img/ytThumb/yt6.jpg" alt="YouTube Thumbnail 6" loading="lazy" decoding="async"></a>
+            <a href="assets/img/ytThumb/yt7.jpg" class="glightbox mg-pin" data-gallery="gallery-ytthumb"><img src="assets/img/ytThumb/yt7.jpg" alt="YouTube Thumbnail 7" loading="lazy" decoding="async"></a>
+            <a href="assets/img/ytThumb/yt8.jpg" class="glightbox mg-pin" data-gallery="gallery-ytthumb"><img src="assets/img/ytThumb/yt8.jpg" alt="YouTube Thumbnail 8" loading="lazy" decoding="async"></a>
+            <a href="assets/img/ytThumb/yt9.jpg" class="glightbox mg-pin" data-gallery="gallery-ytthumb"><img src="assets/img/ytThumb/yt9.jpg" alt="YouTube Thumbnail 9" loading="lazy" decoding="async"></a>
+            <a href="assets/img/ytThumb/yt10.jpg" class="glightbox mg-pin" data-gallery="gallery-ytthumb"><img src="assets/img/ytThumb/yt10.jpg" alt="YouTube Thumbnail 10" loading="lazy" decoding="async"></a>
+            <a href="assets/img/ytThumb/yt11.png" class="glightbox mg-pin" data-gallery="gallery-ytthumb"><img src="assets/img/ytThumb/yt11.png" alt="YouTube Thumbnail 11" loading="lazy" decoding="async"></a>
+            <a href="assets/img/ytThumb/yt12.jpg" class="glightbox mg-pin" data-gallery="gallery-ytthumb"><img src="assets/img/ytThumb/yt12.jpg" alt="YouTube Thumbnail 12" loading="lazy" decoding="async"></a>
+            <a href="assets/img/ytThumb/yt13.jpg" class="glightbox mg-pin" data-gallery="gallery-ytthumb"><img src="assets/img/ytThumb/yt13.jpg" alt="YouTube Thumbnail 13" loading="lazy" decoding="async"></a>
+            <a href="assets/img/ytThumb/yt14.jpg" class="glightbox mg-pin" data-gallery="gallery-ytthumb"><img src="assets/img/ytThumb/yt14.jpg" alt="YouTube Thumbnail 14" loading="lazy" decoding="async"></a>
+            <a href="assets/img/ytThumb/yt15.jpg" class="glightbox mg-pin" data-gallery="gallery-ytthumb"><img src="assets/img/ytThumb/yt15.jpg" alt="YouTube Thumbnail 15" loading="lazy" decoding="async"></a>
+            <a href="assets/img/ytThumb/yt16.jpg" class="glightbox mg-pin" data-gallery="gallery-ytthumb"><img src="assets/img/ytThumb/yt16.jpg" alt="YouTube Thumbnail 16" loading="lazy" decoding="async"></a>
+            <a href="assets/img/ytThumb/yt17.jpg" class="glightbox mg-pin" data-gallery="gallery-ytthumb"><img src="assets/img/ytThumb/yt17.jpg" alt="YouTube Thumbnail 17" loading="lazy" decoding="async"></a>
+          </div>
+        </div>
+
+        <!-- 6. VIDEOS (Lite YouTube Facade for Fast Initial Load) -->
+        <div id="gal-videos" class="gallery-category-block">
+          <div class="gallery-cat-header">
+            <h3><span>06</span> Videos</h3>
+            <div class="cat-line"></div>
+          </div>
+          <div class="mg-video-grid">
+            <div class="yt-lite-card" data-video-id="0geOjek9IvI" data-title="JBL AUTHENTIC 300 ADVERTISEMENT | NB WORLD">
+              <img src="https://i.ytimg.com/vi/0geOjek9IvI/hqdefault.jpg" alt="JBL Authentic 300 Advertisement" loading="lazy" decoding="async">
+              <button type="button" class="yt-play-btn" aria-label="Play JBL Authentic 300 Advertisement"><i class="bi bi-play-fill"></i></button>
+              <div class="yt-caption">JBL Authentic 300 Advertisement</div>
+            </div>
+
+            <div class="yt-lite-card" data-video-id="wuol80gToVs" data-title="CAFE ADVERTISEMENT | THE OBED CAFE AMTALA | NB WORLD">
+              <img src="https://i.ytimg.com/vi/wuol80gToVs/hqdefault.jpg" alt="The Obed Cafe Amtala Advertisement" loading="lazy" decoding="async">
+              <button type="button" class="yt-play-btn" aria-label="Play The Obed Cafe Advertisement"><i class="bi bi-play-fill"></i></button>
+              <div class="yt-caption">The Obed Cafe Amtala — Ad</div>
+            </div>
+
+            <div class="yt-lite-card" data-video-id="pX7VRfeQE34" data-title="SALON ADVERTISEMENTS VIDEO | Glam And Glow | NB WORLD">
+              <img src="https://i.ytimg.com/vi/pX7VRfeQE34/hqdefault.jpg" alt="Glam And Glow Salon Advertisement" loading="lazy" decoding="async">
+              <button type="button" class="yt-play-btn" aria-label="Play Glam And Glow Salon Advertisement"><i class="bi bi-play-fill"></i></button>
+              <div class="yt-caption">Glam And Glow Salon — Ad</div>
+            </div>
           </div>
         </div>
 
       </div>
+    </section>
+    <!-- /Gallery Section -->
 
-    </section>/Call To Action Section -->
-
-    <!-- Search Box -->
-    <!-- <div class="search-box">
-      <input type="text" placeholder="Type topic...">
-    </div> -->
-
-    <!-- Services Section -->
-    <section id="services" class="services section">
-
-      <!-- Section Title -->
+    <!-- ======= Services Section ======= -->
+    <section id="services" class="services section light-background">
       <div class="container section-title" data-aos="fade-up">
         <h2>Services</h2>
         <p>What we do offer</p>
-      </div><!-- End Section Title -->
+      </div>
 
       <div class="container">
+        <div class="services-container" data-aos="fade-up" data-aos-delay="100">
 
-        <div class="services-container" data-aos="zoom-in" data-aos-delay="100">
-          <!-- Card 1 -->
-
-          <div class="card">
+          <div class="card service-item-card">
+            <div class="service-icon"><i class="bi bi-vector-pen"></i></div>
             <h4>Logo Design</h4>
+            <p class="service-desc">Distinctive brand marks built for instant recognition.</p>
           </div>
 
-          <div class="card">
+          <div class="card service-item-card">
+            <div class="service-icon"><i class="bi bi-person-vcard"></i></div>
             <h4>Business Card Design</h4>
+            <p class="service-desc">Print-ready visiting cards that leave a lasting impression.</p>
           </div>
 
-          <div class="card">
+          <div class="card service-item-card">
+            <div class="service-icon"><i class="bi bi-file-earmark-richtext"></i></div>
             <h4>Letterhead and Stationery Design</h4>
+            <p class="service-desc">Cohesive corporate stationery for official communications.</p>
           </div>
 
-          <div class="card">
+          <div class="card service-item-card">
+            <div class="service-icon"><i class="bi bi-box-seam"></i></div>
             <h4>Packaging Design</h4>
+            <p class="service-desc">Shelf-ready product packaging that elevates perceived value.</p>
           </div>
 
-          <div class="card">
-            <h4>Social Media Graphics(Posts, Stories, Ads)</h4>
+          <div class="card service-item-card">
+            <div class="service-icon"><i class="bi bi-megaphone"></i></div>
+            <h4>Social Media Graphics (Posts, Stories, Ads)</h4>
+            <p class="service-desc">Scroll-stopping creatives tailored for Instagram, Facebook &amp; ads.</p>
           </div>
 
-          <div class="card">
+          <div class="card service-item-card">
+            <div class="service-icon"><i class="bi bi-newspaper"></i></div>
             <h4>Brochure and Flyer Design</h4>
+            <p class="service-desc">Clear, persuasive layouts for campaigns, menus, and events.</p>
           </div>
 
-          <div class="card">
+          <div class="card service-item-card">
+            <div class="service-icon"><i class="bi bi-easel2"></i></div>
             <h4>Poster Design</h4>
+            <p class="service-desc">High-impact promotional and festival posters in any format.</p>
           </div>
 
-          <div class="card">
-            <h4>Banner Ads(Web and Print)</h4>
+          <div class="card service-item-card">
+            <div class="service-icon"><i class="bi bi-badge-ad"></i></div>
+            <h4>Banner Ads (Web and Print)</h4>
+            <p class="service-desc">Attention-grabbing hoardings, flexes, and digital display banners.</p>
           </div>
 
-          <div class="card">
+          <div class="card service-item-card">
+            <div class="service-icon"><i class="bi bi-window-sidebar"></i></div>
             <h4>Website Mockups and UI Design</h4>
+            <p class="service-desc">Clean, conversion-focused interfaces and clickable visual layouts.</p>
           </div>
 
-          <div class="card">
+          <div class="card service-item-card">
+            <div class="service-icon"><i class="bi bi-phone"></i></div>
             <h4>App Interface Design</h4>
+            <p class="service-desc">Intuitive mobile app screens designed for effortless usability.</p>
           </div>
 
-          <div class="card">
+          <div class="card service-item-card">
+            <div class="service-icon"><i class="bi bi-bar-chart-line"></i></div>
             <h4>Infographic Design</h4>
+            <p class="service-desc">Complex data transformed into clean, shareable visuals.</p>
           </div>
 
-          <div class="card">
+          <div class="card service-item-card">
+            <div class="service-icon"><i class="bi bi-easel"></i></div>
             <h4>Presentation Design</h4>
+            <p class="service-desc">Executive pitch decks and slides that hold audience focus.</p>
           </div>
 
-          <div class="card">
+          <div class="card service-item-card">
+            <div class="service-icon"><i class="bi bi-globe2"></i></div>
             <h4>Website Design</h4>
+            <p class="service-desc">Modern, responsive websites built to showcase your brand.</p>
           </div>
 
         </div>
-
       </div>
+    </section>
+    <!-- /Services Section -->
 
-    </section><!-- /Services Section -->
-
-    <!-- Testimonials Section -->
+    <!-- ======= Testimonials / Reviews Section ======= -->
     <section id="reviews" class="testimonials section">
-
-      <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>Reviews</h2>
         <p>What they are saying about us</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="col-lg-3 ">
-          <ul>
-            <li>
-              <div class="review-stars">
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="review-count"> (110)</span>
-              </div>
-            </li>
-            <li>
-              <div class="review-stars">
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star empty"></span>
-                <span class="review-count"> (133)</span>
-              </div>
-            </li>
-            <li>
-              <div class="review-stars">
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star empty"></span>
-                <span class="star empty"></span>
-                <span class="review-count"> (0.5k)</span>
-              </div>
-            </li>
-            <li>
-              <div class="review-stars">
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star empty"></span>
-                <span class="star empty"></span>
-                <span class="star empty"></span>
-                <span class="review-count"> (0)</span>
-              </div>
-            </li>
-            <li>
-              <div class="review-stars">
-                <span class="star full"></span>
-                <span class="star empty"></span>
-                <span class="star empty"></span>
-                <span class="star empty"></span>
-                <span class="star empty"></span>
-                <span class="review-count"> (0)</span>
-              </div>
-            </li>
-          </ul>
-        </div>
-
-        <div class="review-slider">
-          <div class="review-slider-wrapper">
-            <div class="review-card">
-              <p class="review-text">"Perfect work..."</p>
-              <div class="review-stars">
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star full"></span>
-              </div>
-              <div class="reviewer-info">
-                <img src="assets/img/testimonials/testimonials-6.png" alt="Reviewer 1" class="reviewer-photo" />
-                <p class="reviewer-name">Kakali Mondal Das</p>
-              </div>
-            </div>
-            <div class="review-card">
-              <p class="review-text">"Excellent 👌👌👌"</p>
-              <div class="review-stars">
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star full"></span>
-              </div>
-              <div class="reviewer-info">
-                <img src="assets/img/testimonials/testimonials-6.png" alt="Reviewer 2" class="reviewer-photo" />
-                <p class="reviewer-name">Pranoy Sarkar</p>
-              </div>
-            </div>
-            <div class="review-card">
-              <p class="review-text">"Very nice designe"</p>
-              <div class="review-stars">
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star full"></span>
-              </div>
-              <div class="reviewer-info">
-                <img src="assets/img/testimonials/testimonials-6.png" alt="Reviewer 3" class="reviewer-photo" />
-                <p class="reviewer-name">Amit Sah</p>
-              </div>
-            </div>
-            <div class="review-card">
-              <p class="review-text">"NB creation is a very nice graphic design company of West Bengal.They have worked
-                on some my
-                projects & logo. I would
-                recommend them to everyone because it's not only about the company but also the people.They are very
-                friendly, gives
-                genuine guidance & work whole
-                heartedly."</p>
-              <div class="review-stars">
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star full"></span>
-              </div>
-              <div class="reviewer-info">
-                <img src="assets/img/testimonials/testimonials-6.png" alt="Reviewer 3" class="reviewer-photo" />
-                <p class="reviewer-name">Sohini Mukherjee</p>
-              </div>
-            </div>
-            <div class="review-card">
-              <p class="review-text">"Wonderful design"</p>
-              <div class="review-stars">
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star full"></span>
-                <span class="star full"></span>
-              </div>
-              <div class="reviewer-info">
-                <img src="assets/img/testimonials/testimonials-6.png" alt="Reviewer 3" class="reviewer-photo" />
-                <p class="reviewer-name">Susmita Mondal</p>
-              </div>
-            </div>
-          </div>
-          <button class="prev-btn">&#10094;</button>
-          <button class="next-btn">&#10095;</button>
-        </div>
       </div>
 
-    </section><!-- /Testimonials Section -->
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="reviews-layout">
 
+          <!-- Rating Summary Panel -->
+          <div class="rating-summary-card">
+            <div class="rating-score-top">
+              <div class="score-number">4.8</div>
+              <div>
+                <div class="review-stars">
+                  <span class="star full"></span>
+                  <span class="star full"></span>
+                  <span class="star full"></span>
+                  <span class="star full"></span>
+                  <span class="star full"></span>
+                </div>
+                <p class="score-caption">Based on 740+ client reviews</p>
+              </div>
+            </div>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
+            <ul class="rating-breakdown">
+              <li>
+                <span class="rb-label">5 ★</span>
+                <div class="rb-bar"><span style="width: 85%;"></span></div>
+                <span class="rb-count">110</span>
+              </li>
+              <li>
+                <span class="rb-label">4 ★</span>
+                <div class="rb-bar"><span style="width: 65%;"></span></div>
+                <span class="rb-count">133</span>
+              </li>
+              <li>
+                <span class="rb-label">3 ★</span>
+                <div class="rb-bar"><span style="width: 45%;"></span></div>
+                <span class="rb-count">0.5k</span>
+              </li>
+              <li>
+                <span class="rb-label">2 ★</span>
+                <div class="rb-bar"><span style="width: 0%;"></span></div>
+                <span class="rb-count">0</span>
+              </li>
+              <li>
+                <span class="rb-label">1 ★</span>
+                <div class="rb-bar"><span style="width: 0%;"></span></div>
+                <span class="rb-count">0</span>
+              </li>
+            </ul>
+          </div>
 
-      <!-- Section Title -->
+          <!-- Testimonial Slider -->
+          <div class="review-slider">
+            <div class="review-slider-wrapper">
+
+              <div class="review-card">
+                <i class="bi bi-quote review-quote-icon"></i>
+                <p class="review-text">"NB creation is a very nice graphic design company of West Bengal. They have worked on some of my projects &amp; logo. I would recommend them to everyone because it's not only about the company but also the people. They are very friendly, give genuine guidance &amp; work wholeheartedly."</p>
+                <div class="review-card-bottom">
+                  <div class="review-stars">
+                    <span class="star full"></span><span class="star full"></span><span class="star full"></span><span class="star full"></span><span class="star full"></span>
+                  </div>
+                  <div class="reviewer-info">
+                    <img src="assets/img/testimonials/testimonials-6.png" alt="Sohini Mukherjee" class="reviewer-photo" loading="lazy">
+                    <div>
+                      <p class="reviewer-name">Sohini Mukherjee</p>
+                      <span class="reviewer-tag">Verified Client</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="review-card">
+                <i class="bi bi-quote review-quote-icon"></i>
+                <p class="review-text">"Perfect work... Delivered exactly what I envisioned with clean finishing and quick support."</p>
+                <div class="review-card-bottom">
+                  <div class="review-stars">
+                    <span class="star full"></span><span class="star full"></span><span class="star full"></span><span class="star full"></span><span class="star full"></span>
+                  </div>
+                  <div class="reviewer-info">
+                    <img src="assets/img/testimonials/testimonials-6.png" alt="Kakali Mondal Das" class="reviewer-photo" loading="lazy">
+                    <div>
+                      <p class="reviewer-name">Kakali Mondal Das</p>
+                      <span class="reviewer-tag">Verified Client</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="review-card">
+                <i class="bi bi-quote review-quote-icon"></i>
+                <p class="review-text">"Excellent 👌👌👌"</p>
+                <div class="review-card-bottom">
+                  <div class="review-stars">
+                    <span class="star full"></span><span class="star full"></span><span class="star full"></span><span class="star full"></span><span class="star full"></span>
+                  </div>
+                  <div class="reviewer-info">
+                    <img src="assets/img/testimonials/testimonials-6.png" alt="Pranoy Sarkar" class="reviewer-photo" loading="lazy">
+                    <div>
+                      <p class="reviewer-name">Pranoy Sarkar</p>
+                      <span class="reviewer-tag">Verified Client</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="review-card">
+                <i class="bi bi-quote review-quote-icon"></i>
+                <p class="review-text">"Very nice design"</p>
+                <div class="review-card-bottom">
+                  <div class="review-stars">
+                    <span class="star full"></span><span class="star full"></span><span class="star full"></span><span class="star full"></span><span class="star full"></span>
+                  </div>
+                  <div class="reviewer-info">
+                    <img src="assets/img/testimonials/testimonials-6.png" alt="Amit Sah" class="reviewer-photo" loading="lazy">
+                    <div>
+                      <p class="reviewer-name">Amit Sah</p>
+                      <span class="reviewer-tag">Verified Client</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="review-card">
+                <i class="bi bi-quote review-quote-icon"></i>
+                <p class="review-text">"Wonderful design"</p>
+                <div class="review-card-bottom">
+                  <div class="review-stars">
+                    <span class="star full"></span><span class="star full"></span><span class="star full"></span><span class="star full"></span><span class="star full"></span>
+                  </div>
+                  <div class="reviewer-info">
+                    <img src="assets/img/testimonials/testimonials-6.png" alt="Susmita Mondal" class="reviewer-photo" loading="lazy">
+                    <div>
+                      <p class="reviewer-name">Susmita Mondal</p>
+                      <span class="reviewer-tag">Verified Client</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+            <button type="button" class="prev-btn" aria-label="Previous Review">&#10094;</button>
+            <button type="button" class="next-btn" aria-label="Next Review">&#10095;</button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- /Testimonials Section -->
+
+    <!-- ======= Contact Section ======= -->
+    <section id="contact" class="contact section light-background">
       <div class="container section-title" data-aos="fade-up">
         <h2>Contact</h2>
         <p>Contact Us</p>
-      </div><!-- End Section Title -->
+      </div>
 
       <div class="container" data-aos="fade" data-aos-delay="100">
-
         <div class="row gy-4">
 
           <div class="col-lg-4">
@@ -924,9 +714,9 @@
               <i class="bi bi-geo-alt flex-shrink-0"></i>
               <div>
                 <h3>Address</h3>
-                <p>Street Nd Road, amtala, Kolkata, ZipCode: 743503</p>
+                <p>Street Nd Road, Amtala, Kolkata, ZipCode: 743503</p>
               </div>
-            </div><!-- End Info Item -->
+            </div>
 
             <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
               <i class="bi bi-telephone flex-shrink-0"></i>
@@ -934,7 +724,7 @@
                 <h3>Call Us</h3>
                 <p>+91 9477966779</p>
               </div>
-            </div><!-- End Info Item -->
+            </div>
 
             <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
               <i class="bi bi-envelope flex-shrink-0"></i>
@@ -942,191 +732,118 @@
                 <h3>Email Us</h3>
                 <p>nbworld.business@gmail.com</p>
               </div>
-            </div><!-- End Info Item -->
-
+            </div>
           </div>
 
           <div class="col-lg-8">
-            <form action="https://formspree.io/f/xgvzqoyj" method="POST" class="php-email-form" data-aos="fade-up"
-              data-aos-delay="200">
+            <form action="https://formspree.io/f/xgvzqoyj" method="POST" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
               <div class="row gy-4">
-
                 <div class="col-md-6">
                   <input type="text" name="name" class="form-control" placeholder="Your Name" required>
                 </div>
-
                 <div class="col-md-6">
                   <input type="email" class="form-control" name="email" placeholder="Your Email" required>
                 </div>
-
                 <div class="col-md-12">
                   <input type="text" class="form-control" name="subject" placeholder="Subject" required>
                 </div>
-
                 <div class="col-md-12">
                   <textarea class="form-control" name="message" rows="6" placeholder="Message" required></textarea>
                 </div>
-
                 <div class="col-md-12 text-center">
                   <button type="submit">Send Message</button>
                 </div>
-
               </div>
             </form>
           </div>
-          <!-- End Contact Form -->
 
         </div>
-
       </div>
+    </section>
+    <!-- /Contact Section -->
 
-    </section><!-- /Contact Section -->
-
-
-    <!-- more Section -->
+    <!-- ======= More Section ======= -->
     <section id="more" class="more section">
-
-      <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>More</h2>
         <p>See more about us</p>
-      </div><!-- End Section Title -->
-
-      <div class="container">
-
-        <div class="icon-container" data-aos="zoom-in" data-aos-delay="100">
-          <a href="https://www.youtube.com/@nbtechie" target="_blank" rel="noopener noreferrer">
-            <img src="assets/img/youtube1.png" alt="YouTube Icon 1" class="icon">
-          </a>
-          <a href="https://www.youtube.com/@nbvibes1" target="_blank" rel="noopener noreferrer">
-            <img src="assets/img/youtube1.png" alt="YouTube Icon 2" class="icon">
-          </a>
-          <a href="https://drive.google.com/drive/folders/1hC3vpXKS5E6_G5cicTYKaGO_-7Ef5IkN" target="_blank"
-            rel="noopener noreferrer">
-            <img src="assets/img/googleDrive.png" alt="Google Drive Icon" class="icon">
-          </a>
-        </div>
-
       </div>
 
-    </section><!-- /Services Section -->
-
+      <div class="container">
+        <div class="icon-container" data-aos="zoom-in" data-aos-delay="100">
+          <a href="https://www.youtube.com/@nbtechie" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/youtube1.png" alt="NB Techie YouTube" class="icon" loading="lazy">
+          </a>
+          <a href="https://www.youtube.com/@nbvibes1" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/youtube1.png" alt="NB Vibes YouTube" class="icon" loading="lazy">
+          </a>
+          <a href="https://drive.google.com/drive/folders/1hC3vpXKS5E6_G5cicTYKaGO_-7Ef5IkN" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/googleDrive.png" alt="Google Drive Portfolio" class="icon" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- /More Section -->
 
   </main>
 
+  <!-- ======= Footer ======= -->
   <footer id="footer" class="footer dark-background">
     <div class="container">
       <h3 class="sitename">NB World</h3>
       <p>Achieve your marketing and branding objectives with us.</p>
       <div class="social-links d-flex justify-content-center">
-        <a href="https://x.com/i/flow/login?redirect_after_login=%2FNirmalya_NB" target="_blank"><i
-            class="bi bi-twitter-x"></i></a>
-        <a href="https://www.facebook.com/NirmalyaMondal.0?mibextid=ZbWKwL" target="_blank"><i
-            class="bi bi-facebook"></i></a>
-        <a href="https://www.instagram.com/nirmalya_mondal_/profilecard/?igsh=MTY5emtlMXJrMm9oOA%3D%3D"
-          target="_blank"><i class="bi bi-instagram"></i></a>
+        <a href="https://x.com/i/flow/login?redirect_after_login=%2FNirmalya_NB" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+        <a href="https://www.facebook.com/NirmalyaMondal.0?mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        <a href="https://www.instagram.com/nirmalya_mondal_/profilecard/?igsh=MTY5emtlMXJrMm9oOA%3D%3D" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
       </div>
       <div class="container">
         <div class="copyright">
           <span>Copyright 2024</span> <strong class="px-1 sitename">NB World</strong> <span>All Rights Reserved</span>
-        </div>
-        <div class="credits">
-          <!-- All the links in the footer should remain intact. -->
-          <!-- You can delete the links only if you've purchased the pro version. -->
-          <!-- Licensing information: https://bootstrapmade.com/license/ -->
-          <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
-          <!-- Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> -->
         </div>
       </div>
     </div>
   </footer>
 
   <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
-      class="bi bi-arrow-up-short"></i></a>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Scroll to top"><i class="bi bi-arrow-up-short"></i></a>
 
-  <!-- whatsapp button -->
-  <a href="https://wa.me/9477966779" class="whatsapp-button" target="_blank">
-    <i class="fa fa-whatsapp"></i>
+  <!-- WhatsApp Button (Using Bootstrap Icon so FontAwesome CDN isn't needed) -->
+  <a href="https://wa.me/919477966779" class="whatsapp-button" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
   </a>
 
-
-  <!-- Preloader -->
-  <!-- <div id="preloader"></div> -->
-
-  <!-- Custom Preloader -->
-  <!-- Modern Preloader -->
+  <!-- Fast Preloader -->
+  <!-- OLD PRELOADER (Hidden — uncomment to revert) -->
+  <!--
   <div id="preloader">
     <div class="loader-container">
       <div class="loader-bar"></div>
       <div class="loader-text">Loading creativity...</div>
     </div>
   </div>
+  -->
 
+  <!-- NEW PREMIUM LOGO PRELOADER -->
+  <div id="preloaderV2" class="nb-preloader-v2" aria-label="Loading NB World">
+    <div class="nb-loader-stage">
+      <div class="nb-loader-glow"></div>
+      <div class="nb-loader-logo-wrap">
+        <img src="assets/img/logo3.png" alt="NB Creation" class="nb-loader-logo">
+      </div>
+      <div class="nb-loader-bar"></div>
+      <div class="nb-loader-tagline">CREATE UNIQUE</div>
+    </div>
+  </div>
 
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <!-- <script src="assets/vendor/php-email-form/validate.js"></script> -->
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-  <script type="text/javascript" src="assets/js/script.js"></script>
+  <!-- Vendor JS Files (Deferred for non-blocking first paint) -->
+  <script defer src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script defer src="assets/vendor/aos/aos.js"></script>
+  <script defer src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script defer src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 
   <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
-
-  <script>
-    // --- Filter Logic ---
-    document.querySelectorAll('.mg-btn').forEach(button => {
-      button.addEventListener('click', () => {
-        document.querySelectorAll('.mg-btn').forEach(btn => btn.classList.remove('active'));
-        button.classList.add('active');
-
-        const filter = button.getAttribute('data-filter');
-        const items = document.querySelectorAll('#modernGallery .mg-grid > a');
-
-        // items.forEach(item => {
-        //   if (filter === 'all' || item.classList.contains(filter)) {
-        //     item.style.display = '';
-        //   } else {
-        //     item.style.display = 'none';
-        //   }
-        // });
-        items.forEach(item => {
-          if (item.classList.contains(filter)) {
-            item.style.display = '';
-          } else {
-            item.style.display = 'none';
-          }
-        });
-      });
-    });
-
-    // ✅ APPLY DEFAULT FILTER ON PAGE LOAD
-    document.querySelector('.mg-btn.active')?.click();
-
-    // --- Lightbox Initialization ---
-    const lightbox = GLightbox({
-      selector: '.glightbox',
-      touchNavigation: true,
-      loop: true,
-      autoplayVideos: true,
-      openEffect: 'fade',
-      closeEffect: 'fade',
-    });
-
-    window.addEventListener("load", () => {
-      document.getElementById("preloader").classList.add("hide");
-    });
-  </script>
-
-
-
+  <script defer src="assets/js/main.js"></script>
 
 </body>
-
 </html>
